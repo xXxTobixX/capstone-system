@@ -1,0 +1,47 @@
+# Dependencies
+vendor/
+
+# Environment specific
+.env
+.env.local
+.env.*.local
+
+# Composer
+composer.lock
+composer.phar
+composer-setup.php
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cache
+cache/
+tmp/
+
+# Database
+*.db
+*.sqlite
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# PHP
+*.php~
+.htaccess
+
+# Sensitive files
+config/database.php
+config/email.php
